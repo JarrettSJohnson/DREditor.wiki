@@ -17,12 +17,22 @@ Now we're ready to create a Character Asset.
 DREditor categorizes characters as three different types: `Headmaster`, `Student`, and `Protagonist`. Hierarchically, `Protagonist`s are `Student`s, but not the inverse is not necessarily true. `Headmaster`s and `Student`s are `Character`s. When scripting, this hierarchy is respected when casting.
 
 ```csharp
-private void CastToStudent(Protagonist protagonist)
+private Student CastToStudent(Protagonist protagonist)
 {
-  var student = protagonist as Student:
+  return protagonist as Student:
 }
 ```
 
 Student assets can be created via `Create` > `DREditor` > `Characters` > `Student`.
 
+(Image here)
 
+Fill out the fields of the Character assets. You may also optionally provide a color for each Character in case you want to use it for UI (or other) purposes.
+
+Under the `Sprites` sub-menu, you'll find an `Add Sprite` button. These sprites are where you'll store character expressions by their textures (as Unity's `Texture2D` or `Material` depending on version) and their respective names. These expressions will be easily referred to by the [Dialogue Editor](Dialogue-Editor).
+
+(Image here)
+
+Now, with a `Character` asset, return to the `Character Database` asset and store the newly created `Character` asset here.
+
+(Image here)
