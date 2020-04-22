@@ -1,1 +1,1 @@
-Head to [this link](https://docs.google.com/document/d/1k1-QF6mbjYEe87kjkwyoiluwKSpJJOkPaWjbJfaF4RI/edit) for how to use the Dialogue Importer.
+Head to [this link](https://docs.google.com/document/d/1k1-QF6mbjYEe87kjkwyoiluwKSpJJOkPaWjbJfaF4RI/edit?usp=sharing) for how to use the Dialogue Importer.
