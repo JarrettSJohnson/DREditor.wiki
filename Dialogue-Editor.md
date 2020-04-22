@@ -23,7 +23,7 @@ Note: This is non-tested pseudocode. Used to just give a general guide of how to
 
 using DRDialogue = DREditor.DialogueEditor.Dialogue;
 
-public class Dialogue : Monobehavior
+public class DialogueController : MonoBehavior
 {
   [SerializeField]
   private DRDialogue dialogue = null;
