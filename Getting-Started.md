@@ -25,14 +25,14 @@ private Student CastToStudent(Protagonist protagonist)
 
 Student assets can be created via `Create` > `DREditor` > `Characters` > `Student`.
 
-(Image here)
+![](https://i.imgur.com/mUV5sBx.png)
 
 Fill out the fields of the Character assets. You may also optionally provide a color for each Character in case you want to use it for UI (or other) purposes.
 
 Under the `Sprites` sub-menu, you'll find an `Add Sprite` button. These sprites are where you'll store character expressions by their textures (as Unity's `Texture2D` or `Material` depending on version) and their respective names. These expressions will be easily referred to by the [Dialogue Editor](Dialogue-Editor).
 
-(Image here)
+![](https://i.imgur.com/oiPP1DF.png)
 
 Now, with a `Character` asset, return to the `Character Database` asset and store the newly created `Character` asset here.
 
-(Image here)
+![](https://i.imgur.com/CRqX1vt.png)
