@@ -37,8 +37,8 @@ public class DialogueController : MonoBehavior
   public void RunNextLine()
   {
     currLine++;
-    var line = dialogue.Lines[currLine];
     if (currLine >= dialogue.Lines.Count) { EndDialogue(); }
+    var line = dialogue.Lines[currLine];
     ProcessStudent(line.Speaker);
     ProcessExpression(line.Expression);
     ProcessEvents(line.Events);
